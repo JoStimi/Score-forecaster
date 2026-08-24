@@ -191,8 +191,8 @@ print(f.outcome_probabilities)  # {'W': 0.43, 'D': 0.26, 'L': 0.31}
 Requires Python 3.10+. **The model itself has no third-party dependencies** — it runs on the standard library alone.
 
 ```bash
-git clone https://github.com/<your-username>/wc26-score-forecaster.git
-cd wc26-score-forecaster
+git clone https://github.com/JoStimi/Score-forecaster.git
+cd Score-forecaster
 pip install -e ".[dev]"      # editable install + pytest for the test suite
 
 python -m wc26forecaster.predict "Spain" "France"   # forecast a fixture (main use)
