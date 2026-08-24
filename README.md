@@ -11,8 +11,8 @@ No trained black box, no hidden parameters: every forecast can be reproduced by 
 You need [Python 3.10+](https://www.python.org/downloads/). Open a terminal and run these three lines **once** to set it up:
 
 ```bash
-git clone https://github.com/<your-username>/wc26-score-forecaster.git
-cd wc26-score-forecaster
+git clone https://github.com/JoStimi/Score-forecaster.git
+cd Score-forecaster
 pip install -e .
 ```
 
