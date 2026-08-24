@@ -1,0 +1,5 @@
+# The core model and backtest use the Python standard library only —
+# there are no runtime dependencies to install.
+#
+# For development (running the test suite):
+pytest>=7

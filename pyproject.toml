@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wc26-score-forecaster"
+version = "0.1.0"
+description = "A calibrated Elo-Poisson exact-score forecaster for football tournaments."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Johan Steimes" }]
+keywords = ["football", "elo", "poisson", "forecasting", "world-cup"]
+# The core model uses the standard library only. pytest is for development.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+wc26-predict = "wc26forecaster.predict:main"
+wc26-backtest = "wc26forecaster.backtest:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
